@@ -24,15 +24,9 @@ TQLQwbMygM1xQBeW1Uz92WsM4sMKgHn85S
 
 - ##### [Zen](https://pages2.advayta.org/activities/wallets_vosd#zen)
 
-5357 1423 0353 3416 Olena Drandarova  
-IBAN: LT543130010144879010
-
-#### [**Россия (₽)**](https://pages2.advayta.org/activities/wallets_vosd#%D1%80%D0%BE%D1%81%D1%81%D0%B8%D1%8F-%E2%82%BD)
-
-- ##### [**Сбербанк**](https://pages2.advayta.org/activities/wallets_vosd#%D1%81%D0%B1%D0%B5%D1%80%D0%B1%D0%B0%D0%BD%D0%BA)
-
-4276 4200 4899 2142 Elena Drandarova
-
+Карта 5354 5649 9437 5786   \
+IBAN: IT93 O036 6901 6007 4089 0015 359 \
+VLADYSLAV MORHUNENKO
 #### [**Украина (гривны)**](https://pages2.advayta.org/activities/wallets_vosd#%D1%83%D0%BA%D1%80%D0%B0%D0%B8%D0%BD%D0%B0-%D0%B3%D1%80%D0%B8%D0%B2%D0%BD%D1%8B)
 
 - ##### [**Приват**](https://pages2.advayta.org/activities/wallets_vosd#%D0%BF%D1%80%D0%B8%D0%B2%D0%B0%D1%82)
