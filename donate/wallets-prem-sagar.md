@@ -18,8 +18,9 @@ image:
 ## **1) Евро:**
 
 **Revolut**
-5354564985073382 Olena Drandarova  
-IBAN IT69 N036 6901 6001 2828 0464 374  
+Карта 5354 5649 9437 5786 
+VLADYSLAV MORHUNENKO
+IBAN: IT93 O036 6901 6007 4089 0015 359
 В примечании пишите “donate”
 
 ## **2) Paypal:** 
